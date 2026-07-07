@@ -27,16 +27,15 @@ Integration of [Gedmo/DoctrineExtensions](https://github.com/doctrine-extensions
 | dev    | `^0.7`  | `master` | `3.0+` | `>=7.2` |
 | stable | `^0.6`  | `master` | `3.0+` | `>=7.2` |
 
-## Content
+## Contents
 
 - [Installation](#installation)
 - [Configuration](#configuration)
-- [Listeners](#listeners)
-- [Translatable](#translatable)
-- [IpTraceable](#iptraceable)
+  - [Listeners](#listeners)
+  - [Translatable](#translatable)
+  - [IpTraceable](#iptraceable)
 - [Entity mapping](#entity-mapping)
 - [Examples](#examples)
-- [Development](#development)
 
 ## Installation
 
